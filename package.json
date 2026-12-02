@@ -1,0 +1,11 @@
+{
+  "name": "coracao-imagens-estoque",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "bun index.ts"
+  },
+  "dependencies": {
+    "pg": "^8.13.3"
+  }
+}
